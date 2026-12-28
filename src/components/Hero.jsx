@@ -159,15 +159,6 @@ export default function Hero() {
                 <Mail className="h-4 w-4 text-cyan-300" />
                 Contact Me
               </a>
-
-              <a
-                href="/Bittu_Kumar_Resume.pdf"
-                download="Bittu_Kumar_Resume.pdf"
-                className="inline-flex items-center gap-2 px-6 py-3 rounded-xl text-sm sm:text-base font-semibold text-cyan-200 bg-cyan-500/10 border border-cyan-400/30 hover:bg-cyan-500/20 hover:border-cyan-400/50 transition-all hover:-translate-y-0.5"
-              >
-                <Download className="h-4 w-4" />
-                Resume
-              </a>
             </motion.div>
           </div>
 
