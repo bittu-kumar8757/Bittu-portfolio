@@ -21,7 +21,7 @@ export default function Projects() {
         >
           <div>
             <h2 className="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-white">
-              Selected full-stack builds
+              Things I’ve Built
             </h2>
           </div>
         </motion.div>
